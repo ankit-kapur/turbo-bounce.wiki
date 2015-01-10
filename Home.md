@@ -3,9 +3,9 @@
 ***
 
 Screenshot 1
-![Screenshot 1](https://drive.google.com/file/d/0B2EoDq14HPBrdFdkUDRsWlpmSnM/view?usp=sharing "Screenshot 1")
+![Screenshot 1](https://drive.google.com/file/d/0B2EoDq14HPBrdFdkUDRsWlpmSnM/view?usp=sharing)
 
 ***
 
 Screenshot 2
-![Screenshot 2](https://drive.google.com/file/d/0B2EoDq14HPBra3BZeVk1eEdRdTQ/view?usp=sharing "Screenshot 2"
+![Screenshot 2](https://drive.google.com/file/d/0B2EoDq14HPBra3BZeVk1eEdRdTQ/view?usp=sharing)
