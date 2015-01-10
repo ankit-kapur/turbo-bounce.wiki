@@ -4,7 +4,7 @@ deflection degree calculation, and gravity pull were implemented from scratch. M
 
 ***
 
-![Screenshot 1](/src/images/screenshots/screenshot1.png "Screenshot 1")
+![Screenshot 1](https://github.com/ankit-kapur/turbo-bounce/blob/master/src/images/screenshots/screenshot1.png)
 
 
 ***
